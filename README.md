@@ -6,4 +6,4 @@
 - View on [Chinese Wikipedia](https://zh.wikipedia.org/w/index.php?title=User:Mrhso2014/PublicKey&oldid=96055642)
 
 ### My Accounts on Various Platforms
-[A list written in Chinese](https://github.com/mrhso/mrhso/blob/main/%E5%90%84%E5%B9%B3%E5%8F%B0%E8%B4%A6%E6%88%B7%E5%88%97%E8%A1%A8.md) is available.
+[A list written in Chinese](https://github.com/mrhso/mrhso/blob/main/%E5%90%84%E5%B9%B3%E5%8F%B0%E8%B4%A6%E5%8F%B7%E5%88%97%E8%A1%A8.md) is available.
